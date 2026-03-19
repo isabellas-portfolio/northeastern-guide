@@ -8,12 +8,14 @@ export type GuideBadge = {
   icon?: ReactNode;
 };
 
+export type GuideTag = { label: string; icon: string };
+
 export type GuideCard = {
   title: string;
   description: string;
   href?: string;
   badges?: GuideBadge[];
-  tags?: Array<{ label: string; icon: string }>;
+  tags?: GuideTag[];
   tip?: string;
 };
 
