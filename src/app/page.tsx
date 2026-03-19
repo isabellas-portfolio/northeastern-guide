@@ -104,22 +104,55 @@ export default function Home() {
           </Section>
         ))}
 
-        <footer className="mx-auto max-w-6xl px-4 pb-12 pt-10">
-          <div className="flex flex-col gap-3 rounded-3xl border border-black/5 bg-nu-cream/70 p-6 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-sm text-nu-charcoal/70">
-              Made for new Northeastern students by a (fictional) graduating
-              senior who survived late-night Canvas deadlines.
-            </p>
-            <div className="flex items-center gap-3">
-              <a
-                href="#top"
-                className="inline-flex h-10 items-center justify-center rounded-full border border-black/5 bg-nu-cream/80 px-4 text-sm font-semibold text-nu-charcoal transition hover:bg-nu-cream/90"
-              >
-                Back to top
-              </a>
+        <section className="mt-20 pb-16 sm:pb-20">
+          <div className="mx-auto max-w-4xl px-4">
+            <div className="rounded-2xl border border-nu-red/20 bg-nu-red/7 p-8 shadow-sm transition hover:-translate-y-0.5 hover:bg-nu-red/10 hover:shadow-md">
+              <h2 className="text-2xl font-semibold text-nu-red mb-4">
+                Who built this?
+              </h2>
+
+              <p className="text-lg font-bold text-nu-charcoal">Isabella Iype</p>
+
+              <p className="mt-1 mb-6 text-sm font-medium leading-relaxed text-nu-charcoal/60">
+                B.S. Computer Science &amp; English '26
+                <br />
+                Northeastern University
+              </p>
+
+              <div className="space-y-2 text-sm">
+                <a
+                  href="https://isabellaiype.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block font-semibold text-nu-charcoal hover:text-nu-red transition"
+                >
+                  isabellaiype.com
+                </a>
+
+                <a
+                  href="https://www.linkedin.com/in/isabella-iype-neu/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block font-semibold text-nu-charcoal hover:text-nu-red transition"
+                >
+                  LinkedIn
+                </a>
+
+                <a
+                  href="mailto:isabellaiype@gmail.com"
+                  className="block font-semibold text-nu-charcoal hover:text-nu-red transition"
+                >
+                  isabellaiype@gmail.com
+                </a>
+              </div>
+
+              <p className="mt-6 text-sm leading-relaxed text-nu-charcoal/70 italic">
+                why does this site exist? i wanted to build something i wish i
+                had my freshman year. i hope it makes college a bit easier!
+              </p>
             </div>
           </div>
-        </footer>
+        </section>
       </main>
     </div>
   );
