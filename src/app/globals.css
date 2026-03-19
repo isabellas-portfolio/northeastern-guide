@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --nu-red: #c8102e;
+  --nu-charcoal: #1a1a1a;
+  --nu-cream: #faf9f7;
+  --nu-card: #f3f3f3;
+
+  --background: var(--nu-cream);
+  --foreground: var(--nu-charcoal);
+
+  /* Typography */
+  --font-body: var(
+    --font-lato,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    Helvetica,
+    Arial,
+    "Apple Color Emoji",
+    "Segoe UI Emoji"
+  );
+  --font-heading: ui-serif, Georgia, "Times New Roman", Times, serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-nu-red: var(--nu-red);
+  --color-nu-charcoal: var(--nu-charcoal);
+  --color-nu-cream: var(--nu-cream);
+  --color-nu-card: var(--nu-card);
+  --font-sans: var(--font-body);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
